@@ -1,0 +1,19 @@
+[
+  {"q": "What are the main limitations of ROS1 compared to ROS2?", "source": "ros2_humble_tutorial.pdf", "keywords": ["single point of failure"]},
+  {"q": "Which middleware technology is ROS2 communication built on?", "source": "ros2_humble_tutorial.pdf", "keywords": ["DDS-based"]},
+  {"q": "Which DDS implementations can ROS2 use?", "source": "ros2_humble_tutorial.pdf", "keywords": ["Cyclone DDS"]},
+  {"q": "What is the layer between the ROS client library and DDS called?", "source": "ros2_humble_tutorial.pdf", "keywords": ["rmw"]},
+  {"q": "What is the difference between a service and a topic?", "source": "ros2_humble_tutorial.pdf", "keywords": ["Synchronous request/reply"]},
+  {"q": "How do I run a task that takes a long time and reports progress?", "source": "ros2_humble_tutorial.pdf", "keywords": ["Long-running tasks"]},
+  {"q": "What is a launch file used for?", "source": "ros2_humble_tutorial.pdf", "keywords": ["System configuration and startup"]},
+  {"q": "Which programming languages can I use with ROS2?", "source": "ros2_humble_tutorial.pdf", "keywords": ["Language-agnostic"]},
+  {"q": "How do I make ROS2 load automatically in every new terminal?", "source": "ros2_humble_tutorial.pdf", "keywords": ["bashrc"]},
+  {"q": "Which command installs the full ROS2 Humble desktop package?", "source": "ros2_humble_tutorial.pdf", "keywords": ["ros - humble - desktop"]},
+  {"q": "How many communication modules can an S7-1200 CPU support?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["three CMs"]},
+  {"q": "Which security features protect the CPU and the control program?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["know-how", "Copy protection"]},
+  {"q": "Which programming languages does STEP 7 provide?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["structured control language"]},
+  {"q": "How can I stop someone from running my program on a different controller?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["bind your program"]},
+  {"q": "On which side of the CPU do signal modules connect?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["right side of the CPU"]},
+  {"q": "What changed about work memory in the V4.6 release?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["Increased work memory"]},
+  {"q": "Is SNMP turned on by default?", "source": "s71200_system_manual_en-US_en-US.pdf", "keywords": ["disables SNMP"]}
+]
